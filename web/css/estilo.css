@@ -4842,3 +4842,603 @@ body {
         transform: none;
     }
 }
+
+
+/* ==========================================================
+   GRUPO STELLAR - REPORTES Y AUDITORIA MOBILE
+   FASE 7
+   ========================================================== */
+
+@media screen and (max-width: 900px) {
+
+    /* ESTRUCTURA GENERAL */
+
+    body.reportes-body .reportes-contenedor,
+    body.auditoria-body .auditoria-contenedor {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 12px 24px;
+        max-width: 1600px;
+        margin: 0 auto;
+    }
+
+    body.reportes-body .encabezado,
+    body.auditoria-body .auditoria-encabezado {
+        margin-bottom: 18px;
+    }
+
+    body.reportes-body .encabezado h1,
+    body.auditoria-body .auditoria-encabezado h1 {
+        color: #f8fafc;
+        font-size: clamp(24px, 6.5vw, 32px);
+        line-height: 1.3;
+    }
+
+    body.reportes-body .encabezado p,
+    body.auditoria-body .auditoria-encabezado p {
+        color: #94a3b8;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* ==========================================
+       REPORTES - FILTROS
+       ========================================== */
+
+    body.reportes-body .filtros-reporte {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 15px;
+        margin-bottom: 12px;
+        border-radius: 14px;
+    }
+
+    body.reportes-body .filtros-reporte > div {
+        min-width: 0;
+        width: 100%;
+    }
+
+    body.reportes-body .filtros-reporte input {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        min-height: 48px;
+        font-size: 16px;
+        padding: 10px 8px;
+        color-scheme: dark;
+    }
+
+    body.reportes-body .btn-filtrar {
+        grid-column: 1 / -1;
+        width: 100%;
+        min-height: 46px;
+        border-radius: 10px;
+        font-size: 14px;
+    }
+
+    body.reportes-body .form-exportar {
+        margin: 0 0 18px;
+    }
+
+    body.reportes-body .btn-exportar {
+        width: 100%;
+        min-height: 48px;
+        border-radius: 11px;
+        font-size: 14px;
+
+        background: linear-gradient(
+            135deg,
+            #15803d,
+            #166534
+        );
+    }
+
+    /* RESUMEN FINANCIERO */
+
+    body.reportes-body .resumen {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 16px;
+    }
+
+    body.reportes-body .tarjeta {
+        min-width: 0;
+        padding: 14px;
+        border-radius: 14px;
+    }
+
+    body.reportes-body .titulo {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    body.reportes-body .numero {
+        font-size: clamp(21px, 6vw, 30px);
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+
+    /* METODOS DE PAGO */
+
+    body.reportes-body .seccion {
+        padding: 14px;
+        margin-bottom: 16px;
+        border-radius: 15px;
+        min-width: 0;
+    }
+
+    body.reportes-body .seccion h2 {
+        font-size: 17px;
+        line-height: 1.4;
+        margin-bottom: 16px;
+    }
+
+    body.reportes-body .metodos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    body.reportes-body .metodo {
+        min-width: 0;
+        padding: 15px 10px;
+        border-radius: 12px;
+        text-align: left;
+    }
+
+    body.reportes-body .metodo h3 {
+        font-size: 12px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    body.reportes-body .monto {
+        font-size: clamp(18px, 5vw, 25px);
+        overflow-wrap: anywhere;
+    }
+
+    /* ==========================================
+       AUDITORIA - TEMA OSCURO
+       ========================================== */
+
+    body.auditoria-body {
+        background: #020817;
+        color: #e2e8f0;
+    }
+
+    body.auditoria-body .contenido {
+        background: linear-gradient(
+            145deg,
+            #071122,
+            #020817
+        );
+    }
+
+    body.auditoria-body .auditoria-tarjeta {
+        background: linear-gradient(
+            145deg,
+            #111e32,
+            #0b1528
+        );
+
+        border: 1px solid #29384e;
+        border-radius: 15px;
+        padding: 14px;
+        margin-bottom: 16px;
+        min-width: 0;
+    }
+
+    body.auditoria-body .auditoria-filtros {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    body.auditoria-body .campo-filtro {
+        min-width: 0;
+    }
+
+    body.auditoria-body .campo-filtro:first-child,
+    body.auditoria-body .auditoria-filtros > div:last-child {
+        grid-column: 1 / -1;
+    }
+
+    body.auditoria-body .campo-filtro label {
+        color: #cbd5e1;
+        font-size: 12px;
+    }
+
+    body.auditoria-body .campo-filtro input,
+    body.auditoria-body .campo-filtro select {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        min-height: 48px;
+        font-size: 16px;
+        color: #e2e8f0;
+        background: #081528;
+        border: 1px solid #33445e;
+        border-radius: 10px;
+        color-scheme: dark;
+    }
+
+    body.auditoria-body .btn-filtrar,
+    body.auditoria-body .btn-limpiar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 46px;
+        border-radius: 10px;
+        font-size: 14px;
+    }
+
+    body.auditoria-body .btn-filtrar {
+        background: #2563eb;
+    }
+
+    body.auditoria-body .btn-limpiar {
+        color: #cbd5e1;
+        background: #26364d;
+        border: 1px solid #33445e;
+    }
+
+    body.auditoria-body .contador-registros {
+        color: #94a3b8;
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    body.auditoria-body .contador-registros strong {
+        color: #f1f5f9;
+        display: block;
+        font-size: 16px;
+    }
+
+    /* ==========================================
+       CONVERTIR TABLAS EN TARJETAS
+       ========================================== */
+
+    body.reportes-body .tabla-contenedor,
+    body.auditoria-body .auditoria-tabla-contenedor {
+        width: 100%;
+        max-width: 100%;
+        overflow: visible;
+        background: transparent;
+        border: 0;
+        box-shadow: none;
+    }
+
+    body.reportes-body .tabla,
+    body.auditoria-body .auditoria-tabla {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    body.reportes-body .tabla thead,
+    body.auditoria-body .auditoria-tabla thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    body.reportes-body .tabla tbody,
+    body.auditoria-body .auditoria-tabla tbody {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        gap: 12px;
+    }
+
+    body.reportes-body .tabla tbody tr,
+    body.reportes-body .tabla tbody tr:nth-child(even),
+    body.reportes-body .tabla tbody tr:hover,
+    body.auditoria-body .auditoria-tabla tbody tr,
+    body.auditoria-body .auditoria-tabla tbody tr:hover {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 14px;
+        min-width: 0;
+
+        background: linear-gradient(
+            145deg,
+            #10243a,
+            #09182b
+        );
+
+        border: 1px solid rgba(56,189,248,.16);
+        border-radius: 14px;
+    }
+
+    body.reportes-body .tabla td,
+    body.auditoria-body .auditoria-tabla td {
+        display: block;
+        width: auto;
+        min-width: 0;
+        max-width: none;
+        padding: 0;
+        border: 0;
+        color: #dbe6f5;
+        font-size: 13px;
+        text-align: left;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        background: transparent;
+    }
+
+    /* ==========================================
+       HISTORIAL DE PAGOS - 10 COLUMNAS
+       ========================================== */
+
+    body.reportes-body .tabla td:nth-child(4) {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        font-size: 16px;
+        font-weight: 800;
+        color: #f1f5f9;
+        padding-bottom: 12px;
+        border-bottom: 1px solid #26364b;
+    }
+
+    body.reportes-body .tabla td:nth-child(7) {
+        grid-column: 1;
+        grid-row: 2;
+        color: #4ade80;
+        font-size: 22px;
+        font-weight: 900;
+    }
+
+    body.reportes-body .tabla td:nth-child(6) {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    body.reportes-body .tabla td:nth-child(1) {
+        grid-column: 1;
+        grid-row: 3;
+        color: #60a5fa;
+    }
+
+    body.reportes-body .tabla td:nth-child(3) {
+        grid-column: 2;
+        grid-row: 3;
+    }
+
+    body.reportes-body .tabla td:nth-child(2) {
+        grid-column: 1;
+        grid-row: 4;
+    }
+
+    body.reportes-body .tabla td:nth-child(5) {
+        grid-column: 2;
+        grid-row: 4;
+    }
+
+    body.reportes-body .tabla td:nth-child(8) {
+        grid-column: 1;
+        grid-row: 5;
+    }
+
+    body.reportes-body .tabla td:nth-child(9) {
+        grid-column: 2;
+        grid-row: 5;
+    }
+
+    body.reportes-body .tabla td:nth-child(10) {
+        grid-column: 1 / -1;
+        grid-row: 6;
+        padding-top: 10px;
+        border-top: 1px solid #26364b;
+    }
+
+    /* ETIQUETAS DEL HISTORIAL */
+
+    body.reportes-body .tabla td:nth-child(1):not([colspan])::before {
+        content: "Codigo de pago";
+    }
+
+    body.reportes-body .tabla td:nth-child(2)::before {
+        content: "Fecha";
+    }
+
+    body.reportes-body .tabla td:nth-child(3)::before {
+        content: "Codigo cliente";
+    }
+
+    body.reportes-body .tabla td:nth-child(5)::before {
+        content: "Periodo";
+    }
+
+    body.reportes-body .tabla td:nth-child(6)::before {
+        content: "Metodo";
+    }
+
+    body.reportes-body .tabla td:nth-child(7)::before {
+        content: "Monto";
+    }
+
+    body.reportes-body .tabla td:nth-child(8)::before {
+        content: "Nro. operacion";
+    }
+
+    body.reportes-body .tabla td:nth-child(9)::before {
+        content: "Estado";
+    }
+
+    body.reportes-body .tabla td:nth-child(10)::before {
+        content: "Observacion";
+    }
+
+    /* ==========================================
+       AUDITORIA - 7 COLUMNAS
+       ========================================== */
+
+    body.auditoria-body .auditoria-tabla td:nth-child(3) {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(4) {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(6) {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #f1f5f9;
+        padding: 10px 0;
+        border-bottom: 1px solid #26364b;
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(2) {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(1) {
+        grid-column: 2;
+        grid-row: 3;
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(5) {
+        grid-column: 1 / -1;
+        grid-row: 4;
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(7) {
+        grid-column: 1 / -1;
+        grid-row: 5;
+        padding-top: 10px;
+        border-top: 1px solid #26364b;
+        color: #94a3b8;
+    }
+
+    /* ETIQUETAS DE AUDITORIA */
+
+    body.auditoria-body .auditoria-tabla td:nth-child(1):not([colspan])::before {
+        content: "ID Auditoria";
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(2)::before {
+        content: "Usuario";
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(3)::before {
+        content: "Modulo";
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(4)::before {
+        content: "Accion";
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(5)::before {
+        content: "ID Registro";
+    }
+
+    body.auditoria-body .auditoria-tabla td:nth-child(7)::before {
+        content: "Fecha y hora";
+    }
+
+    /* ESTILO COMUN DE ETIQUETAS */
+
+    body.reportes-body .tabla td::before,
+    body.auditoria-body .auditoria-tabla td::before {
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        color: #94a3b8;
+        margin-bottom: 6px;
+        line-height: 1.4;
+    }
+
+    /* ESTADOS */
+
+    body.reportes-body .estado,
+    body.auditoria-body .badge-modulo,
+    body.auditoria-body .badge-accion {
+        display: inline-block;
+        max-width: 100%;
+        padding: 7px 9px;
+        font-size: 11px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        border-radius: 10px;
+    }
+
+    body.auditoria-body .badge-modulo {
+        background: #172f53;
+        color: #93c5fd;
+        border: 1px solid #28518a;
+    }
+
+    body.auditoria-body .badge-accion {
+        background: #123b2a;
+        color: #86efac;
+        border: 1px solid #226344;
+    }
+
+    /* ESTADO SIN REGISTROS */
+
+    body.reportes-body .tabla td[colspan],
+    body.auditoria-body .auditoria-tabla td[colspan] {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        padding: 20px 10px !important;
+        text-align: center;
+        color: #94a3b8 !important;
+        line-height: 1.6;
+    }
+
+    /* BOTON VOLVER */
+
+    body.reportes-body .boton {
+        width: 100%;
+        min-height: 48px;
+        font-size: 14px;
+        border-radius: 11px;
+    }
+}
+
+/* CELULARES MUY ESTRECHOS */
+
+@media screen and (max-width: 360px) {
+
+    body.reportes-body .filtros-reporte,
+    body.auditoria-body .auditoria-filtros {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    body.reportes-body .tarjeta {
+        padding: 11px;
+    }
+
+    body.reportes-body .numero {
+        font-size: 19px;
+    }
+
+    body.reportes-body .tabla tbody tr,
+    body.auditoria-body .auditoria-tabla tbody tr {
+        padding: 11px;
+        gap: 10px;
+    }
+}
+
+/* PANTALLAS TACTILES */
+
+@media (hover: none) {
+
+    body.reportes-body .tarjeta:hover,
+    body.reportes-body .metodo:hover,
+    body.reportes-body .btn-filtrar:hover,
+    body.reportes-body .btn-exportar:hover,
+    body.reportes-body .boton:hover {
+        transform: none;
+    }
+}
