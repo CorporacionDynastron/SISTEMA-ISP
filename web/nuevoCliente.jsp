@@ -231,7 +231,7 @@
 
 </head>
 
-<body>
+<body class="cliente-form-body">
 
 <div class="sistema">
 
@@ -706,5 +706,6 @@
 
 </script>
 
-<body class="cliente-form-body">
+
+</body>
 </html>
