@@ -103,7 +103,7 @@
 
     <link
         rel="stylesheet"
-        href="${pageContext.request.contextPath}/css/estilo.css"
+        href="${pageContext.request.contextPath}/css/estilo.css?v=8"
     >
 
 
@@ -693,7 +693,7 @@
 </head>
 
 
-<body>
+<body class="cuenta-body">
 
 
 <div class="sistema">
@@ -998,7 +998,7 @@
                         <div class="tabla-contenedor">
 
 
-                            <table class="tabla-cuenta">
+                            <table class="tabla-cuenta tabla-pendientes">
 
 
                                 <thead>
@@ -1230,7 +1230,7 @@
                         <div class="tabla-contenedor">
 
 
-                            <table class="tabla-cuenta">
+                            <table class="tabla-cuenta tabla-historial-cuotas">
 
 
                                 <thead>
@@ -1451,7 +1451,7 @@
                         <div class="tabla-contenedor">
 
 
-                            <table class="tabla-cuenta">
+                            <table class="tabla-cuenta tabla-historial-pagos">
 
 
                                 <thead>
@@ -1634,7 +1634,7 @@
 </div>
 
 
-<body class="cuenta-body">
+</body>
 
 
 </html>
