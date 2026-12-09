@@ -44,11 +44,12 @@
 <head>
 
     <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Reportes - Sistema ISP</title>
 
     <link rel="stylesheet"
-          href="${pageContext.request.contextPath}/css/estilo.css">
+          href="${pageContext.request.contextPath}/css/estilo.css?v=7">
 
     <style>
 
