@@ -95,6 +95,7 @@
 <head>
 
     <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>
         Cobranzas - Grupo Stellar
@@ -102,7 +103,7 @@
 
     <link
         rel="stylesheet"
-        href="${pageContext.request.contextPath}/css/estilo.css"
+        href="${pageContext.request.contextPath}/css/estilo.css?v=5"
     >
 
     <style>
