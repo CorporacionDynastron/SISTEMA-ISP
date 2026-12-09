@@ -337,7 +337,8 @@
 
 </head>
 
-<body>
+
+<body class="login-body">
 
 <div class="login">
 
@@ -463,6 +464,6 @@
 
 </div>
 
-<body class="login-body">
+</body>
 
 </html>
