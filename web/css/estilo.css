@@ -3318,3 +3318,287 @@ body {
     .clientes-directory-heading { align-items: flex-start; flex-direction: column; }
     .clientes-table-footer { flex-direction: column; }
 }
+
+
+/* ==========================================================
+   GRUPO STELLAR - MOBILE RESPONSIVE
+   FASE 1: NAVEGACION Y ESTRUCTURA GENERAL
+   ========================================================== */
+
+/* Mantener la navegacion original en escritorio */
+
+.stellar-mobile-header,
+.stellar-menu-overlay {
+    display: none;
+}
+
+/* DISPOSITIVOS MOVILES Y TABLETS */
+
+@media screen and (max-width: 900px) {
+
+    /* ESTRUCTURA GENERAL */
+
+    body .sistema {
+        display: block;
+        width: 100%;
+        min-height: 100vh;
+        padding-top: 64px;
+    }
+
+    body .sistema > .contenido {
+        margin-left: 0 !important;
+        width: 100% !important;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* BARRA SUPERIOR MOVIL */
+
+    .stellar-mobile-header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+
+        height: 64px;
+        padding: 0 16px;
+
+        background: #050f1e;
+        border-bottom: 1px solid rgba(56,189,248,.18);
+
+        box-shadow: 0 4px 24px rgba(0,0,0,.25);
+
+        z-index: 2002;
+    }
+
+    .stellar-mobile-brand {
+        color: #f8fafc;
+        font-size: 19px;
+        font-weight: 800;
+        letter-spacing: -.5px;
+    }
+
+    .stellar-mobile-brand span {
+        color: #38bdf8;
+    }
+
+    /* BOTON HAMBURGUESA */
+
+    .stellar-menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+
+        background: rgba(56,189,248,.08);
+        border: 1px solid rgba(56,189,248,.20);
+        border-radius: 12px;
+
+        cursor: pointer;
+        padding: 0;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .stellar-menu-toggle span {
+        display: block;
+        width: 21px;
+        height: 2px;
+
+        background: #38bdf8;
+        border-radius: 4px;
+
+        transition: transform .25s ease, opacity .25s ease;
+    }
+
+    /* ANIMACION DEL BOTON */
+
+    .stellar-menu-toggle.stellar-open span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .stellar-menu-toggle.stellar-open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .stellar-menu-toggle.stellar-open span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* MENU LATERAL DESPLEGABLE */
+
+    #stellarSidebar {
+        position: fixed;
+
+        top: 64px;
+        bottom: 0;
+        left: 0;
+
+        width: min(300px, calc(100vw - 48px));
+        min-width: 0;
+        max-width: 100%;
+
+        background: #071222;
+
+        border-right: 1px solid rgba(56,189,248,.15);
+
+        transform: translateX(-105%);
+        visibility: hidden;
+
+        transition: transform .28s ease,
+                    visibility .28s;
+
+        overflow-y: auto;
+        overscroll-behavior: contain;
+
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+
+        z-index: 2001;
+    }
+
+    #stellarSidebar.stellar-open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    #stellarSidebar .logo {
+        padding: 24px 20px;
+        font-size: 22px;
+    }
+
+    #stellarSidebar .menu {
+        padding: 12px;
+    }
+
+    #stellarSidebar .menu a {
+        display: flex;
+        align-items: center;
+
+        min-height: 48px;
+        padding: 12px 15px;
+
+        font-size: 15px;
+        border-radius: 10px;
+    }
+
+    #stellarSidebar .menu a:hover {
+        background: rgba(56,189,248,.10);
+        color: #7dd3fc;
+    }
+
+    /* FONDO OSCURECIDO */
+
+    .stellar-menu-overlay {
+        display: block;
+        position: fixed;
+
+        top: 64px;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        background: rgba(0,5,15,.72);
+        backdrop-filter: blur(4px);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transition: opacity .28s ease,
+                    visibility .28s;
+
+        z-index: 2000;
+    }
+
+    .stellar-menu-overlay.stellar-open {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    body.stellar-menu-open {
+        overflow: hidden;
+    }
+
+    /* CONTENIDO GENERAL */
+
+    .contenido-principal {
+        padding: 18px 14px;
+    }
+
+    /* Evitar zoom automatico en formularios de iPhone */
+
+    .contenido input,
+    .contenido select,
+    .contenido textarea {
+        font-size: 16px;
+    }
+
+    /* AJUSTES INICIALES DEL DASHBOARD */
+
+    .dashboard-body .dash-main {
+        padding: 16px 14px;
+        min-width: 0;
+    }
+
+    .dashboard-body .dash-hero {
+        padding: 24px 20px;
+        border-radius: 18px;
+        min-height: auto;
+    }
+
+    .dashboard-body .dash-hero-content {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .dashboard-body .dash-hero h1 {
+        font-size: clamp(24px, 6.8vw, 34px);
+        overflow-wrap: anywhere;
+    }
+
+    .dashboard-body .dash-hero p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .dashboard-body .dash-system-status {
+        max-width: 100%;
+        font-size: 9px;
+    }
+
+    .dash-panel {
+        min-width: 0;
+    }
+
+    /* AJUSTES INICIALES DE CLIENTES */
+
+    .clientes-body .clientes-page {
+        padding: 18px 14px;
+    }
+
+    .clientes-body .clientes-table-scroll {
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+/* REDUCIR ANIMACIONES SEGUN PREFERENCIAS DEL USUARIO */
+
+@media (prefers-reduced-motion: reduce) {
+    #stellarSidebar,
+    .stellar-menu-overlay,
+    .stellar-menu-toggle span {
+        transition: none;
+    }
+}
+
