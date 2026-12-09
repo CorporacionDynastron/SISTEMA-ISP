@@ -451,7 +451,8 @@
 
 </head>
 
-<body>
+
+<body class="ficha-body">
 
 <div class="contenedor">
 
@@ -942,6 +943,6 @@ function verComprobante(idPago) {
 
 </script>
 
-	<body class="ficha-body">
+	</body>
 
 </html>
