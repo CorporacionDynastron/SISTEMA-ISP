@@ -9,6 +9,7 @@
 <head>
 
     <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Registrar Pago - Sistema ISP</title>
 
@@ -169,6 +170,8 @@
         }
 
     </style>
+
+<link rel="stylesheet" href="${pageContext.request.contextPath}/css/formularios-mobile.css?v=8">
 
 </head>
 
@@ -809,5 +812,5 @@
 
 </script>
 
-</body>
+<body class="pago-form-body">
 </html>
