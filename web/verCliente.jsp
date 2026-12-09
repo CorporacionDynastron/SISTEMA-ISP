@@ -56,6 +56,7 @@
 <head>
 
     <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>
         Cliente - <%= cliente.getCodigoCliente() %>
@@ -445,6 +446,8 @@
         }
 
     </style>
+
+<link rel="stylesheet" href="${pageContext.request.contextPath}/css/formularios-mobile.css?v=8">
 
 </head>
 
@@ -939,6 +942,6 @@ function verComprobante(idPago) {
 
 </script>
 
-</body>
+	<body class="ficha-body">
 
 </html>
