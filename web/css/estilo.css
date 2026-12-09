@@ -3905,3 +3905,436 @@ body {
         transform: none;
     }
 }
+
+
+
+/* ==========================================================
+   GRUPO STELLAR - CLIENTES PREMIUM MOBILE
+   FASE 3
+   ========================================================== */
+
+@media screen and (max-width: 900px) {
+
+    /* ESTRUCTURA GENERAL */
+
+    .clientes-body .clientes-page {
+        padding: 16px 12px 24px;
+        min-width: 0;
+    }
+
+    .clientes-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        margin-bottom: 16px;
+    }
+
+    .clientes-heading h1 {
+        font-size: clamp(25px, 6.5vw, 34px);
+        line-height: 1.2;
+    }
+
+    .clientes-heading p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .clientes-header .clientes-btn {
+        width: 100%;
+        min-height: 48px;
+        font-size: 14px;
+        border-radius: 12px;
+    }
+
+    /* RESUMEN DE CLIENTES */
+
+    .clientes-overview {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        margin-bottom: 14px;
+    }
+
+    .clientes-overview-card,
+    .clientes-overview-note {
+        min-height: auto;
+        padding: 15px;
+        gap: 12px;
+        border-radius: 14px;
+    }
+
+    .clientes-overview-icon,
+    .clientes-note-icon {
+        width: 42px;
+        height: 42px;
+        flex-basis: 42px;
+    }
+
+    .clientes-overview-note > div,
+    .clientes-overview-card > div {
+        min-width: 0;
+    }
+
+    /* BUSCADOR Y FILTROS */
+
+    .clientes-panel {
+        border-radius: 15px;
+        margin-bottom: 14px;
+        min-width: 0;
+    }
+
+    .clientes-panel-heading {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .clientes-panel-heading h2 {
+        font-size: 17px;
+    }
+
+    .clientes-panel-mark {
+        display: none;
+    }
+
+    .clientes-filter-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .clientes-field-search,
+    .clientes-filter-actions {
+        grid-column: 1 / -1;
+    }
+
+    .clientes-field label {
+        font-size: 12px;
+    }
+
+    .clientes-field input,
+    .clientes-field select {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        height: 48px;
+        font-size: 16px;
+        border-radius: 10px;
+    }
+
+    .clientes-filter-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .clientes-filter-actions .clientes-btn {
+        width: 100%;
+        min-height: 46px;
+        font-size: 13px;
+    }
+
+    /* DIRECTORIO */
+
+    .clientes-directory-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .clientes-directory-heading p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .clientes-table-scroll {
+        width: 100%;
+        max-width: 100%;
+        overflow: visible;
+        padding: 12px;
+    }
+
+    /* TRANSFORMAR TABLA EN TARJETAS */
+
+    .clientes-table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .clientes-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    .clientes-table tbody {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        width: 100%;
+    }
+
+    .clientes-table tbody tr {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+        padding: 15px;
+
+        background: linear-gradient(
+            145deg,
+            #10243a,
+            #09182b
+        );
+
+        border: 1px solid rgba(56,189,248,.17);
+        border-radius: 15px;
+
+        box-shadow: 0 8px 25px rgba(0,0,0,.15);
+    }
+
+    .clientes-table tbody td {
+        display: block;
+        min-width: 0;
+        width: auto;
+        padding: 0;
+        border: 0;
+        font-size: 13px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        background: transparent;
+    }
+
+    .clientes-table tbody tr:hover td {
+        background: transparent;
+    }
+
+    /* FOTO DEL CLIENTE */
+
+    .clientes-table tbody td:nth-child(1):not([colspan]) {
+        grid-column: 1;
+        grid-row: 1;
+        align-self: center;
+    }
+
+    .clientes-avatar {
+        width: 48px;
+        height: 48px;
+        max-width: 100%;
+        border-radius: 13px;
+    }
+
+    .clientes-avatar-fallback:not([style]) {
+        display: flex;
+    }
+
+    /* NOMBRE DEL CLIENTE */
+
+    .clientes-table tbody td:nth-child(3) {
+        grid-column: 2 / -1;
+        grid-row: 1;
+        align-self: center;
+    }
+
+    .clientes-person strong {
+        font-size: 15px;
+        line-height: 1.4;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .clientes-person small {
+        font-size: 11px;
+        color: #94a3b8;
+        line-height: 1.4;
+    }
+
+    /* CODIGO Y ESTADO */
+
+    .clientes-table tbody td:nth-child(2) {
+        grid-column: 1 / 3;
+        grid-row: 2;
+        align-self: center;
+    }
+
+    .clientes-table tbody td:nth-child(9) {
+        grid-column: 3 / -1;
+        grid-row: 2;
+        justify-self: end;
+        align-self: center;
+    }
+
+    .clientes-code {
+        font-size: 11px;
+        padding: 7px 9px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .clientes-status {
+        font-size: 11px;
+        padding: 7px 9px;
+        white-space: normal;
+    }
+
+    .clientes-status i {
+        flex-shrink: 0;
+    }
+
+    /* INFORMACION PERSONAL */
+
+    .clientes-table tbody td:nth-child(4) {
+        grid-column: 1 / 3;
+        grid-row: 3;
+        padding-top: 12px;
+        border-top: 1px solid rgba(148,163,184,.12);
+    }
+
+    .clientes-table tbody td:nth-child(5) {
+        grid-column: 3 / -1;
+        grid-row: 3;
+        padding-top: 12px;
+        border-top: 1px solid rgba(148,163,184,.12);
+    }
+
+    .clientes-table tbody td:nth-child(6) {
+        grid-column: 1 / 3;
+        grid-row: 4;
+    }
+
+    .clientes-table tbody td:nth-child(7) {
+        grid-column: 3 / -1;
+        grid-row: 4;
+    }
+
+    .clientes-table tbody td:nth-child(8) {
+        grid-column: 1 / -1;
+        grid-row: 5;
+    }
+
+    /* ETIQUETAS DE INFORMACION */
+
+    .clientes-table tbody td:nth-child(4)::before {
+        content: "DNI";
+    }
+
+    .clientes-table tbody td:nth-child(5)::before {
+        content: "Telefono";
+    }
+
+    .clientes-table tbody td:nth-child(6)::before {
+        content: "Plan contratado";
+    }
+
+    .clientes-table tbody td:nth-child(7)::before {
+        content: "Precio mensual";
+    }
+
+    .clientes-table tbody td:nth-child(8)::before {
+        content: "Vencimiento";
+    }
+
+    .clientes-table tbody td:nth-child(n+4):nth-child(-n+8)::before {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 11px;
+        font-weight: 700;
+        color: #94a3b8;
+    }
+
+    .clientes-plan-chip,
+    .clientes-due-chip {
+        font-size: 12px;
+        max-width: 100%;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .clientes-price {
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    /* BOTONES DE ACCION */
+
+    .clientes-table tbody td:nth-child(10) {
+        grid-column: 1 / -1;
+        grid-row: 6;
+        padding-top: 12px;
+        border-top: 1px solid rgba(148,163,184,.12);
+    }
+
+    .clientes-row-actions {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+    }
+
+    .clientes-action-btn {
+        min-height: 44px;
+        padding: 8px 5px;
+        font-size: 12px;
+        border-radius: 9px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    /* CUANDO NO EXISTEN CLIENTES */
+
+    .clientes-table tbody td[colspan] {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .clientes-empty-state {
+        padding: 25px 8px;
+    }
+
+    .clientes-empty-state p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .clientes-empty-state .clientes-btn {
+        white-space: normal;
+        text-align: center;
+        min-height: 44px;
+    }
+
+    /* PIE DEL DIRECTORIO */
+
+    .clientes-table-footer {
+        flex-direction: column;
+        padding: 14px;
+        font-size: 11px;
+        line-height: 1.5;
+        color: #94a3b8;
+    }
+}
+
+/* CELULARES MUY ESTRECHOS */
+
+@media screen and (max-width: 360px) {
+
+    .clientes-filter-form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .clientes-table-scroll {
+        padding: 8px;
+    }
+
+    .clientes-table tbody tr {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .clientes-person strong {
+        font-size: 14px;
+    }
+
+    .clientes-action-btn {
+        font-size: 11px;
+    }
+}
