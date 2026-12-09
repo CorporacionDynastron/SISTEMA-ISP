@@ -3602,3 +3602,306 @@ body {
     }
 }
 
+
+/* ==========================================================
+   GRUPO STELLAR - DASHBOARD PREMIUM MOBILE
+   FASE 2
+   ========================================================== */
+
+@media screen and (max-width: 900px) {
+
+    .dashboard-body .dash-main {
+        padding: 14px 12px 24px;
+    }
+
+    /* BARRA DE ESTADO */
+
+    .dashboard-body .dash-topbar {
+        height: 56px;
+        padding: 0 14px;
+        gap: 10px;
+    }
+
+    .dash-topbar-left {
+        min-width: 0;
+        gap: 8px;
+    }
+
+    .dash-system-indicator {
+        font-size: 10px;
+        letter-spacing: .5px;
+    }
+
+    .dash-user-panel {
+        gap: 8px;
+        flex-shrink: 0;
+    }
+
+    .dash-user-avatar {
+        width: 36px;
+        height: 36px;
+        border-radius: 11px;
+    }
+
+    .dash-logout {
+        width: 44px;
+        height: 44px;
+        margin-left: 0;
+    }
+
+    /* HERO PRINCIPAL */
+
+    .dashboard-body .dash-hero {
+        padding: 22px 18px;
+        min-height: auto;
+        border-radius: 19px;
+    }
+
+    .dash-overline {
+        font-size: 9px;
+        letter-spacing: 1.8px;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .dashboard-body .dash-hero h1 {
+        font-size: clamp(25px, 7vw, 36px);
+        line-height: 1.14;
+        letter-spacing: -.8px;
+    }
+
+    .dashboard-body .dash-hero p {
+        font-size: 13px;
+        margin: 12px 0 15px;
+    }
+
+    .dash-status-pulse,
+    .dash-online-dot {
+        flex-shrink: 0;
+    }
+
+    /* INDICADORES EN DOS COLUMNAS */
+
+    .dashboard-body .dash-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-top: 12px;
+    }
+
+    .dashboard-body .dash-kpi {
+        min-width: 0;
+        min-height: 145px;
+        padding: 14px;
+        border-radius: 15px;
+    }
+
+    .dash-kpi-top {
+        gap: 5px;
+    }
+
+    .dash-kpi-icon {
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+        border-radius: 9px;
+    }
+
+    .dash-kpi-code {
+        font-size: 8px;
+        letter-spacing: .5px;
+    }
+
+    .dash-kpi-label {
+        margin-top: 14px;
+        color: #94a3b8;
+        font-size: 10px;
+        line-height: 1.4;
+        letter-spacing: .5px;
+        overflow-wrap: anywhere;
+    }
+
+    .dashboard-body .dash-kpi-number {
+        font-size: clamp(27px, 8vw, 38px);
+        line-height: 1.2;
+        margin-top: 5px;
+        overflow-wrap: anywhere;
+    }
+
+    .dash-kpi-bottom {
+        font-size: 10px;
+        gap: 6px;
+        flex-wrap: wrap;
+        color: #94a3b8;
+    }
+
+    .dash-kpi-line {
+        left: 14px;
+        right: 14px;
+    }
+
+    /* PANELES GENERALES */
+
+    .dash-grid-main,
+    .dash-grid-bottom {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        margin-top: 12px;
+    }
+
+    .dashboard-body .dash-panel {
+        padding: 17px;
+        border-radius: 16px;
+        min-width: 0;
+    }
+
+    .dash-panel-header {
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+
+    .dash-panel-header > div:first-child {
+        min-width: 0;
+    }
+
+    .dash-panel-header h2 {
+        font-size: 17px;
+        overflow-wrap: anywhere;
+    }
+
+    .dash-panel-header p {
+        font-size: 11px;
+        line-height: 1.5;
+        color: #94a3b8;
+    }
+
+    .dash-panel-icon {
+        flex-shrink: 0;
+        width: 36px;
+        height: 36px;
+    }
+
+    /* INGRESOS */
+
+    .dash-revenue-value {
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 18px;
+    }
+
+    .dashboard-body .dash-revenue-value strong {
+        font-size: clamp(26px, 8vw, 40px);
+        overflow-wrap: anywhere;
+    }
+
+    .dash-revenue-footer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+    /* GRAFICO DE INGRESOS */
+
+    .dash-bars-chart {
+        height: 215px;
+        gap: 4px;
+        padding: 8px 0 0;
+    }
+
+    .dash-bar-area {
+        height: 150px;
+    }
+
+    .dashboard-body .dash-bar {
+        width: min(26px, 75%);
+    }
+
+    .dash-bar-value {
+        font-size: 8px;
+        text-align: center;
+        overflow-wrap: anywhere;
+        max-width: 100%;
+        color: #94a3b8;
+    }
+
+    .dash-bar-column > small {
+        font-size: 8px;
+        white-space: normal;
+        text-align: center;
+        color: #94a3b8;
+    }
+
+    /* ACTIVIDAD RECIENTE */
+
+    .dash-activity-item {
+        gap: 9px;
+        padding: 12px 0;
+    }
+
+    .dash-activity-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .dash-activity-info strong {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .dash-activity-amount strong {
+        font-size: 12px;
+    }
+
+    /* ACCIONES RAPIDAS */
+
+    .dash-actions {
+        gap: 10px;
+    }
+
+    .dash-action {
+        min-height: 54px;
+        padding: 12px;
+        border-radius: 12px;
+    }
+
+    .dash-action > div {
+        min-width: 0;
+    }
+
+    .dash-action strong {
+        font-size: 13px;
+    }
+
+    .dash-action small {
+        font-size: 11px;
+        color: #94a3b8;
+    }
+
+    .dash-footer {
+        font-size: 10px;
+        line-height: 1.6;
+    }
+}
+
+/* CELULARES MUY ESTRECHOS */
+
+@media screen and (max-width: 350px) {
+
+    .dashboard-body .dash-kpis {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dashboard-body .dash-kpi {
+        min-height: 125px;
+    }
+}
+
+/* EVITAR EFECTOS HOVER PERMANENTES EN PANTALLAS TACTILES */
+
+@media (hover: none) {
+    .dash-kpi:hover,
+    .dash-action:hover,
+    .dash-bar:hover,
+    .dash-logout:hover {
+        transform: none;
+    }
+}
