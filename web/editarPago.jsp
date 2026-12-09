@@ -84,7 +84,8 @@
 
 </head>
 
-<body>
+
+<body class="pago-form-body">
 
 <div class="contenedor">
 
@@ -226,5 +227,5 @@
 
 </div>
 
-<body class="pago-form-body">
+</body>
 </html>
