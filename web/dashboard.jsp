@@ -138,7 +138,7 @@
 
     <!-- CSS PRINCIPAL DEL SISTEMA -->
     <link rel="stylesheet"
-          href="${pageContext.request.contextPath}/css/estilo.css">
+          href="${pageContext.request.contextPath}/css/estilo.css?v=3">
 </head>
 
 
