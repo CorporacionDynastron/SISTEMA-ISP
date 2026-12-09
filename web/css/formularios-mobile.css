@@ -1,0 +1,795 @@
+
+/* ==========================================================
+   GRUPO STELLAR - FORMULARIOS PREMIUM MOBILE
+   FASE 8
+   ========================================================== */
+
+@media screen and (max-width: 900px) {
+
+    /* CONFIGURACION GENERAL */
+
+    :is(.cliente-form-body, .pago-form-body,
+        .cuenta-body, .ficha-body, .login-body) * {
+        box-sizing: border-box;
+    }
+
+    :is(.cliente-form-body, .pago-form-body,
+        .cuenta-body, .ficha-body) {
+        background: #020817;
+        color: #e2e8f0;
+        font-family: Arial, sans-serif;
+    }
+
+    .cliente-form-body .contenido,
+    .cuenta-body .contenido {
+        background: transparent;
+    }
+
+    .cliente-form-body .contenido-principal,
+    .cuenta-body .contenido-principal {
+        padding: 14px 12px 24px;
+        background: transparent;
+        min-width: 0;
+    }
+
+    /* ==========================================
+       FORMULARIOS DE CLIENTES
+       ========================================== */
+
+    .cliente-form-body .formulario-contenedor {
+        width: 100%;
+        min-width: 0;
+        padding: 18px 15px;
+        border-radius: 16px;
+        background: linear-gradient(145deg, #102036, #0b1528);
+        border: 1px solid #29384e;
+        box-shadow: 0 12px 30px rgba(0,0,0,.2);
+    }
+
+    .cliente-form-body .encabezado-formulario h1 {
+        color: #f8fafc;
+        font-size: clamp(24px, 6.5vw, 30px);
+        line-height: 1.3;
+    }
+
+    .cliente-form-body .encabezado-formulario p,
+    .cliente-form-body .seccion-formulario p,
+    .cliente-form-body .ayuda {
+        color: #94a3b8;
+        line-height: 1.6;
+    }
+
+    .cliente-form-body .seccion-formulario {
+        margin: 24px 0 16px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #334155;
+    }
+
+    .cliente-form-body .seccion-formulario h2 {
+        color: #67e8f9;
+        font-size: 16px;
+    }
+
+    .cliente-form-body .fila {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .cliente-form-body .campo {
+        min-width: 0;
+        margin-bottom: 16px;
+    }
+
+    .cliente-form-body .campo label {
+        color: #cbd5e1;
+        font-size: 13px;
+    }
+
+    /* CAMPOS COMPARTIDOS */
+
+    .cliente-form-body .campo input,
+    .cliente-form-body .campo select,
+    .cliente-form-body .campo textarea,
+    .pago-form-body input:not([type="hidden"]),
+    .pago-form-body select,
+    .pago-form-body textarea {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        min-height: 48px;
+        padding: 12px;
+        border: 1px solid #33445e;
+        border-radius: 10px;
+        background: #081528;
+        color: #e2e8f0;
+        font-size: 16px;
+        color-scheme: dark;
+    }
+
+    .cliente-form-body .campo textarea,
+    .pago-form-body textarea {
+        min-height: 110px;
+        line-height: 1.6;
+    }
+
+    :is(.cliente-form-body, .pago-form-body)
+    :is(input, select, textarea):focus {
+        outline: none;
+        border-color: #38bdf8;
+        box-shadow: 0 0 0 3px rgba(56,189,248,.12);
+    }
+
+    :is(.cliente-form-body, .pago-form-body)
+    input[readonly] {
+        background: #152338;
+        color: #a8b8ce;
+    }
+
+    .cliente-form-body .info-cuota {
+        background: #142b50;
+        border-color: #294d7a;
+        color: #bfdbfe;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* FOTOGRAFIAS Y ARCHIVOS */
+
+    .cliente-form-body .contenedor-foto {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .cliente-form-body .selector-foto {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .cliente-form-body .icono-foto,
+    .cliente-form-body .foto-actual,
+    .cliente-form-body .vista-previa {
+        width: 110px;
+        height: 110px;
+        border: 2px solid #334d72;
+        background: #142b50;
+    }
+
+    :is(.cliente-form-body, .pago-form-body)
+    input[type="file"] {
+        height: auto;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    :is(.cliente-form-body, .pago-form-body)
+    input[type="file"]::file-selector-button {
+        padding: 9px;
+        margin-right: 8px;
+        border: 0;
+        border-radius: 7px;
+        background: #2563eb;
+        color: white;
+        font-size: 12px;
+    }
+
+    /* BOTONES CLIENTES */
+
+    .cliente-form-body .acciones-formulario {
+        flex-direction: column;
+        gap: 10px;
+        border-top-color: #334155;
+    }
+
+    .cliente-form-body .btn-registrar,
+    .cliente-form-body .btn-guardar,
+    .cliente-form-body .btn-cancelar {
+        width: 100%;
+        min-height: 48px;
+        border-radius: 11px;
+        font-size: 14px;
+    }
+
+    .cliente-form-body .btn-cancelar {
+        background: #26364d;
+        color: #cbd5e1;
+        border: 1px solid #33445e;
+    }
+
+    /* ==========================================
+       REGISTRO Y EDICION DE PAGOS
+       ========================================== */
+
+    body.pago-form-body {
+        margin: 0;
+        padding: 16px 12px;
+        min-height: 100vh;
+    }
+
+    .pago-form-body .contenedor {
+        width: 100%;
+        max-width: 650px;
+        margin: 0 auto;
+        padding: 20px 16px;
+        border-radius: 17px;
+        background: linear-gradient(145deg, #102036, #0b1528);
+        border: 1px solid #29384e;
+        box-shadow: 0 14px 35px rgba(0,0,0,.2);
+    }
+
+    .pago-form-body h1 {
+        margin: 0 0 22px;
+        color: #f8fafc;
+        font-size: clamp(24px, 6vw, 30px);
+    }
+
+    .pago-form-body label {
+        color: #cbd5e1;
+        font-size: 13px;
+        margin-top: 17px;
+    }
+
+    .pago-form-body .informacion-cuota {
+        background: #0b192d;
+        border: 1px solid #33445e;
+        border-radius: 13px;
+        padding: 15px;
+    }
+
+    .pago-form-body .informacion-cuota h3 {
+        color: #67e8f9;
+        font-size: 16px;
+    }
+
+    .pago-form-body .dato {
+        gap: 10px;
+        flex-wrap: wrap;
+        border-bottom-color: #26364b;
+        padding: 11px 0;
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .pago-form-body .dato span:first-child {
+        color: #94a3b8;
+    }
+
+    .pago-form-body .dato span:last-child {
+        color: #e2e8f0;
+    }
+
+    .pago-form-body .mensaje {
+        background: #492819;
+        border-color: #8c4b23;
+        color: #fdba74;
+        line-height: 1.6;
+    }
+
+    .pago-form-body .botones {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .pago-form-body button[type="submit"],
+    .pago-form-body .cancelar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        min-height: 48px;
+        margin-left: 0;
+        border-radius: 11px;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    .pago-form-body .cancelar {
+        margin-top: 10px;
+        background: #26364d;
+        color: #cbd5e1;
+        border: 1px solid #33445e;
+    }
+
+    /* ==========================================
+       ESTADO DE CUENTA
+       ========================================== */
+
+    .cuenta-body .estado-cuenta {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .cuenta-body .cabecera-cuenta {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        margin-bottom: 18px;
+    }
+
+    .cuenta-body .cabecera-cuenta h1 {
+        color: #f8fafc;
+        font-size: 26px;
+    }
+
+    .cuenta-body .cabecera-cuenta p {
+        color: #94a3b8;
+        line-height: 1.6;
+    }
+
+    .cuenta-body .acciones-cuenta {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        width: 100%;
+    }
+
+    .cuenta-body .btn-imprimir,
+    .cuenta-body .btn-volver {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 46px;
+        padding: 10px;
+        border-radius: 10px;
+        font-size: 13px;
+    }
+
+    /* PANELES DE INFORMACION */
+
+    .cuenta-body .cliente-card,
+    .cuenta-body .resumen-card,
+    .cuenta-body .seccion-cuenta,
+    .ficha-body .perfil,
+    .ficha-body .card,
+    .ficha-body .resumen-card {
+        min-width: 0;
+        padding: 15px;
+        border-radius: 15px;
+        background: linear-gradient(145deg, #102036, #0b1528);
+        border: 1px solid #29384e;
+        box-shadow: 0 10px 25px rgba(0,0,0,.15);
+    }
+
+    .cuenta-body .cliente-card h2,
+    .cuenta-body .seccion-cuenta h2,
+    .ficha-body .card h3 {
+        color: #f1f5f9;
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+    .cuenta-body .cliente-grid,
+    .cuenta-body .resumen-grid,
+    .ficha-body .resumen-financiero {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .cuenta-body .dato {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .cuenta-body .dato label,
+    .cuenta-body .resumen-card span,
+    .ficha-body .resumen-card span {
+        color: #94a3b8;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .cuenta-body .dato strong,
+    .cuenta-body .resumen-card strong,
+    .ficha-body .resumen-card strong {
+        color: #f1f5f9;
+        font-size: 17px;
+        overflow-wrap: anywhere;
+    }
+
+    .cuenta-body .deuda,
+    .cuenta-body .vencidas-numero {
+        color: #f87171 !important;
+    }
+
+    .cuenta-body .pendientes-numero {
+        color: #fbbf24 !important;
+    }
+
+    .cuenta-body .total-final {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        border-top-color: #334155;
+    }
+
+    .cuenta-body .total-final span {
+        color: #cbd5e1;
+    }
+
+    .cuenta-body .total-final strong,
+    .cuenta-body .atraso {
+        color: #f87171;
+    }
+
+    .cuenta-body .sin-datos {
+        color: #94a3b8;
+        padding: 20px 10px;
+        line-height: 1.6;
+    }
+
+    /* ==========================================
+       FICHA DEL CLIENTE
+       ========================================== */
+
+    .ficha-body .contenedor {
+        width: 100%;
+        padding: 16px 12px;
+    }
+
+    .ficha-body .header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .ficha-body .titulo h1 {
+        color: #f8fafc;
+        font-size: 26px;
+    }
+
+    .ficha-body .titulo p,
+    .ficha-body .codigo {
+        color: #94a3b8;
+        line-height: 1.5;
+    }
+
+    .ficha-body .btn-volver {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        background: #26364d;
+        color: #e2e8f0;
+        border-color: #33445e;
+    }
+
+    .ficha-body .perfil {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .ficha-body .avatar {
+        width: 60px;
+        height: 60px;
+        flex-shrink: 0;
+        border-radius: 16px;
+    }
+
+    .ficha-body .perfil-info {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .ficha-body .perfil-info h2 {
+        font-size: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    .ficha-body .estado {
+        margin-left: 0;
+    }
+
+    .ficha-body .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .ficha-body .dato {
+        gap: 12px;
+        border-bottom-color: #26364b;
+        overflow-wrap: anywhere;
+    }
+
+    .ficha-body .dato span:first-child {
+        color: #94a3b8;
+    }
+
+    .ficha-body .dato span:last-child {
+        min-width: 0;
+        color: #e2e8f0;
+    }
+
+    .ficha-body .card h3 {
+        border-bottom-color: #334155;
+    }
+
+    .ficha-body .plan {
+        background: #142b50;
+        border-color: #294d7a;
+        padding: 16px;
+    }
+
+    .ficha-body .plan-nombre {
+        color: #67e8f9;
+        overflow-wrap: anywhere;
+    }
+
+    .ficha-body .velocidad,
+    .ficha-body .precio small {
+        color: #94a3b8;
+    }
+
+    .ficha-body .precio {
+        color: #4ade80;
+    }
+
+    .ficha-body .resumen-card {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .ficha-body .resumen-icono {
+        background: #142b50;
+        width: 38px;
+        height: 38px;
+    }
+
+    .ficha-body .resumen-card > div {
+        min-width: 0;
+    }
+
+    .ficha-body .sin-pagos,
+    .ficha-body .sin-pagos strong {
+        color: #94a3b8;
+    }
+
+    /* ==========================================
+       TABLAS INTERNAS EN TARJETAS
+       ========================================== */
+
+    .cuenta-body .tabla-contenedor,
+    .ficha-body .tabla-contenedor {
+        width: 100%;
+        min-width: 0;
+        overflow: visible;
+    }
+
+    :is(.cuenta-body .tabla-cuenta,
+        .ficha-body .historial table) {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    :is(.cuenta-body .tabla-cuenta,
+        .ficha-body .historial table) thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    :is(.cuenta-body .tabla-cuenta,
+        .ficha-body .historial table) tbody {
+        display: grid;
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    :is(.cuenta-body .tabla-cuenta,
+        .ficha-body .historial table) tbody tr {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 13px;
+        background: #0b192d;
+        border: 1px solid #29384e;
+        border-radius: 12px;
+    }
+
+    :is(.cuenta-body .tabla-cuenta,
+        .ficha-body .historial table) td {
+        display: block;
+        min-width: 0;
+        padding: 0;
+        border: 0;
+        color: #dbe6f5;
+        font-size: 13px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        text-align: left;
+    }
+
+    :is(.cuenta-body .tabla-cuenta,
+        .ficha-body .historial table) td::before {
+        content: var(--etiqueta, "");
+        display: block;
+        color: #94a3b8;
+        font-size: 11px;
+        font-weight: 700;
+        margin-bottom: 6px;
+    }
+
+    /* CUOTAS PENDIENTES */
+
+    .tabla-pendientes td:nth-child(1) { --etiqueta: "Periodo"; }
+    .tabla-pendientes td:nth-child(2) { --etiqueta: "Generacion"; }
+    .tabla-pendientes td:nth-child(3) { --etiqueta: "Vencimiento"; }
+    .tabla-pendientes td:nth-child(4) { --etiqueta: "Monto"; }
+    .tabla-pendientes td:nth-child(5) { --etiqueta: "Estado"; }
+    .tabla-pendientes td:nth-child(6) { --etiqueta: "Atraso"; }
+
+    /* HISTORIAL DE CUOTAS */
+
+    .tabla-historial-cuotas td:nth-child(1) { --etiqueta: "Periodo"; }
+    .tabla-historial-cuotas td:nth-child(2) { --etiqueta: "Generacion"; }
+    .tabla-historial-cuotas td:nth-child(3) { --etiqueta: "Vencimiento"; }
+    .tabla-historial-cuotas td:nth-child(4) { --etiqueta: "Fecha de pago"; }
+    .tabla-historial-cuotas td:nth-child(5) { --etiqueta: "Monto"; }
+    .tabla-historial-cuotas td:nth-child(6) { --etiqueta: "Estado"; }
+
+    /* HISTORIAL DE PAGOS DEL ESTADO DE CUENTA */
+
+    .tabla-historial-pagos td:nth-child(1) { --etiqueta: "Codigo"; }
+    .tabla-historial-pagos td:nth-child(2) { --etiqueta: "Fecha"; }
+    .tabla-historial-pagos td:nth-child(3) { --etiqueta: "Periodo"; }
+    .tabla-historial-pagos td:nth-child(4) { --etiqueta: "Monto"; }
+    .tabla-historial-pagos td:nth-child(5) { --etiqueta: "Metodo"; }
+    .tabla-historial-pagos td:nth-child(6) { --etiqueta: "Operacion"; }
+    .tabla-historial-pagos td:nth-child(7) { --etiqueta: "Usuario"; }
+
+    /* HISTORIAL DE LA FICHA DEL CLIENTE */
+
+    .ficha-body .historial td:nth-child(1) { --etiqueta: "ID"; }
+    .ficha-body .historial td:nth-child(2) { --etiqueta: "Fecha"; }
+    .ficha-body .historial td:nth-child(3) { --etiqueta: "Periodo"; }
+    .ficha-body .historial td:nth-child(4) { --etiqueta: "Monto"; }
+    .ficha-body .historial td:nth-child(5) { --etiqueta: "Metodo"; }
+    .ficha-body .historial td:nth-child(6) { --etiqueta: "Operacion"; }
+    .ficha-body .historial td:nth-child(7) { --etiqueta: "Comprobante"; }
+
+    .ficha-body .historial td:nth-child(7) {
+        grid-column: 1 / -1;
+    }
+
+    .ficha-body .historial td.monto {
+        color: #4ade80;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .ficha-body .btn-comprobante {
+        width: 100%;
+        min-height: 44px;
+        border-radius: 9px;
+    }
+
+    .cuenta-body .estado-badge {
+        max-width: 100%;
+        white-space: normal;
+    }
+
+    /* ==========================================
+       LOGIN PREMIUM MOBILE
+       ========================================== */
+
+    body.login-body {
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 16px;
+        background-attachment: scroll;
+        align-items: safe center;
+    }
+
+    .login-body .login {
+        width: 100%;
+        max-width: 430px;
+        min-width: 0;
+        padding: 26px 20px;
+        background: rgba(9,24,43,.96);
+        border: 1px solid rgba(56,189,248,.25);
+        border-radius: 24px;
+        box-shadow: 0 20px 65px rgba(0,0,0,.45);
+    }
+
+    .login-body .logo {
+        margin-bottom: 16px;
+    }
+
+    .login-body .logo-imagen {
+        width: 115px;
+        height: 115px;
+    }
+
+    .login-body h1 {
+        color: #f8fafc;
+        font-size: 26px;
+    }
+
+    .login-body .subtitulo {
+        color: #94a3b8;
+        margin-bottom: 24px;
+        line-height: 1.6;
+    }
+
+    .login-body label {
+        color: #cbd5e1;
+        font-size: 13px;
+    }
+
+    .login-body input {
+        width: 100%;
+        min-height: 50px;
+        background: #081528;
+        color: #f1f5f9;
+        border: 1px solid #33445e;
+        border-radius: 11px;
+        font-size: 16px;
+        color-scheme: dark;
+    }
+
+    .login-body input:focus {
+        background: #10243a;
+        border-color: #38bdf8;
+        box-shadow: 0 0 0 3px rgba(56,189,248,.13);
+    }
+
+    .login-body .boton {
+        min-height: 50px;
+        margin-top: 23px;
+        border-radius: 11px;
+        background: linear-gradient(135deg, #0369a1, #0891b2);
+        font-size: 15px;
+    }
+
+    .login-body .footer {
+        border-top-color: #334155;
+        color: #94a3b8;
+        margin-top: 22px;
+        padding-top: 16px;
+        line-height: 1.6;
+    }
+
+    .login-body .error {
+        background: #491f2b;
+        color: #fda4af;
+        border-color: #8e3043;
+        line-height: 1.5;
+    }
+}
+
+/* CELULARES MUY ESTRECHOS */
+
+@media screen and (max-width: 360px) {
+
+    .cuenta-body .cliente-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cliente-form-body .formulario-contenedor,
+    .pago-form-body .contenedor,
+    .login-body .login {
+        padding: 18px 12px;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .login-body .login {
+        animation: none;
+    }
+}
+
+/* CONSERVAR IMPRESION DEL ESTADO DE CUENTA */
+
+@media print {
+    .cuenta-body .stellar-mobile-header,
+    .cuenta-body .stellar-menu-overlay {
+        display: none !important;
+    }
+}
