@@ -7,15 +7,15 @@
 
 <head>
 
-    <meta charset="UTF-8">
+   <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Pagos - Sistema ISP</title>
 
     <!-- CSS PRINCIPAL -->
 
     <link rel="stylesheet"
-          href="${pageContext.request.contextPath}/css/estilo.css">
-
+         href="${pageContext.request.contextPath}/css/estilo.css?v=4">
 
     <style>
 
@@ -883,6 +883,496 @@
         gap: 18px;
     }
 }
+
+
+/* ==========================================================
+   GRUPO STELLAR - PAGOS PREMIUM MOBILE
+   FASE 4
+   ========================================================== */
+
+@media screen and (max-width: 900px) {
+
+    /* ESTRUCTURA GENERAL */
+
+    .pagos-body {
+        background-attachment: scroll;
+    }
+
+    .pagos-body .contenido-principal {
+        padding: 16px 12px 24px;
+        min-width: 0;
+    }
+
+    .pagos-body .pagos-contenido {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* ENCABEZADO */
+
+    .pagos-body .encabezado-pagos {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        margin-bottom: 16px;
+    }
+
+    .pagos-body .encabezado-pagos h1 {
+        font-size: clamp(24px, 6.5vw, 32px);
+        line-height: 1.25;
+    }
+
+    .pagos-body .encabezado-pagos p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .pagos-body .encabezado-pagos .boton {
+        width: 100%;
+        min-height: 48px;
+        font-size: 14px;
+        border-radius: 12px;
+    }
+
+    /* PANEL DE FILTROS */
+
+    .pagos-body .filtros {
+        padding: 16px;
+        border-radius: 15px;
+        margin-bottom: 16px;
+    }
+
+    .pagos-body .filtros-titulo {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    .pagos-body .filtros-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .pagos-body .filtros-grid .campo {
+        min-width: 0;
+    }
+
+    .pagos-body .filtros-grid .campo:first-child,
+    .pagos-body .filtros-grid .campo:nth-child(4) {
+        grid-column: 1 / -1;
+    }
+
+    .pagos-body .campo label {
+        font-size: 12px;
+        margin-bottom: 7px;
+    }
+
+    .pagos-body .campo input,
+    .pagos-body .campo select {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        height: 48px;
+        font-size: 16px;
+        border-radius: 10px;
+        color-scheme: dark;
+    }
+
+    .pagos-body input[type="date"] {
+        display: block;
+        appearance: none;
+        -webkit-appearance: none;
+    }
+
+    .pagos-body .btn-buscar,
+    .pagos-body .btn-limpiar {
+        width: 100%;
+        min-height: 46px;
+        padding: 8px;
+        font-size: 13px;
+        border-radius: 10px;
+    }
+
+    /* CONTENEDOR DE PAGOS */
+
+    .pagos-body .tabla-contenedor {
+        background: transparent;
+        width: 100%;
+        max-width: 100%;
+        border: 0;
+        box-shadow: none;
+        overflow: visible;
+    }
+
+    /* CONVERTIR TABLA EN TARJETAS */
+
+    .pagos-body .tabla-contenedor table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .pagos-body .tabla-contenedor tbody {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        width: 100%;
+    }
+
+    /* OCULTAR VISUALMENTE ENCABEZADOS */
+
+    .pagos-body .tabla-contenedor tr:first-child {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    /* TARJETA INDIVIDUAL */
+
+    .pagos-body .tabla-contenedor tr:not(:first-child) {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        padding: 16px;
+        min-width: 0;
+
+        background: linear-gradient(
+            145deg,
+            #10243a,
+            #09182b
+        );
+
+        border: 1px solid rgba(56,189,248,.18);
+        border-radius: 16px;
+        box-shadow: 0 10px 26px rgba(0,0,0,.18);
+    }
+
+    .pagos-body .tabla-contenedor td {
+        display: block;
+        min-width: 0;
+        width: auto;
+        padding: 0;
+        border: 0;
+        text-align: left;
+        font-size: 13px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        background: transparent;
+    }
+
+    .pagos-body .tabla-contenedor tr:hover td {
+        background: transparent;
+    }
+
+    /* NOMBRE DEL CLIENTE */
+
+    .pagos-body .tabla-contenedor td:nth-child(3) {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        color: #f1f5f9;
+        font-size: 17px;
+        font-weight: 800;
+        line-height: 1.4;
+        padding-bottom: 12px;
+        border-bottom: 1px solid rgba(148,163,184,.15);
+    }
+
+    /* ID Y CODIGO */
+
+    .pagos-body .tabla-contenedor td:nth-child(1) {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(2) {
+        grid-column: 2;
+        grid-row: 2;
+        color: #67e8f9;
+        font-weight: 700;
+    }
+
+    /* MONTO Y METODO */
+
+    .pagos-body .tabla-contenedor td:nth-child(6) {
+        grid-column: 1;
+        grid-row: 3;
+        color: #4ade80;
+        font-size: 22px;
+        font-weight: 900;
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(7) {
+        grid-column: 2;
+        grid-row: 3;
+        font-weight: 700;
+    }
+
+    /* FECHA Y PERIODO */
+
+    .pagos-body .tabla-contenedor td:nth-child(4) {
+        grid-column: 1;
+        grid-row: 4;
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(5) {
+        grid-column: 2;
+        grid-row: 4;
+    }
+
+    /* OPERACION Y OBSERVACION */
+
+    .pagos-body .tabla-contenedor td:nth-child(8) {
+        grid-column: 1 / -1;
+        grid-row: 5;
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(10) {
+        grid-column: 1 / -1;
+        grid-row: 6;
+    }
+
+    /* ETIQUETAS DE LOS CAMPOS */
+
+    .pagos-body .tabla-contenedor td:nth-child(1):not([colspan])::before {
+        content: "ID del pago";
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(2)::before {
+        content: "Codigo del cliente";
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(4)::before {
+        content: "Fecha de pago";
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(5)::before {
+        content: "Periodo";
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(6)::before {
+        content: "Monto pagado";
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(7)::before {
+        content: "Metodo de pago";
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(8)::before {
+        content: "Numero de operacion";
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(10)::before {
+        content: "Observacion";
+    }
+
+    .pagos-body .tabla-contenedor td::before {
+        display: block;
+        margin-bottom: 6px;
+        color: #94a3b8;
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+    /* BOTON VER COMPROBANTE */
+
+    .pagos-body .tabla-contenedor td:nth-child(9) {
+        grid-column: 1 / -1;
+        grid-row: 7;
+    }
+
+    .pagos-body .ver-comprobante {
+        width: 100%;
+        min-height: 46px;
+        padding: 10px;
+        font-size: 13px;
+        font-weight: 700;
+        border-radius: 10px;
+    }
+
+    .pagos-body .sin-comprobante {
+        display: block;
+        text-align: center;
+        padding: 12px;
+        border: 1px dashed #33445e;
+        border-radius: 9px;
+        font-size: 12px;
+        color: #94a3b8;
+    }
+
+    /* BOTONES EDITAR Y ELIMINAR */
+
+    .pagos-body .tabla-contenedor td:nth-child(11) {
+        grid-column: 1 / -1;
+        grid-row: 8;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding-top: 12px;
+        border-top: 1px solid rgba(148,163,184,.15);
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(11) form {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .pagos-body .editar,
+    .pagos-body .eliminar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 46px;
+        margin: 0;
+        padding: 8px 5px;
+        border-radius: 10px;
+        font-size: 13px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .pagos-body .editar {
+        background: rgba(37,99,235,.12);
+        border: 1px solid rgba(96,165,250,.25);
+        color: #93c5fd;
+    }
+
+    /* ESTADO SIN RESULTADOS */
+
+    .pagos-body .tabla-contenedor td[colspan] {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    /* MODAL RESPONSIVE DE COMPROBANTES */
+
+    .pagos-body .modal {
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        padding: 12px;
+        z-index: 9999;
+    }
+
+    .pagos-body .modal-contenido {
+        width: 100%;
+        max-width: 600px;
+        max-height: 90vh;
+        max-height: 90dvh;
+        min-height: 0;
+        border-radius: 16px;
+    }
+
+    .pagos-body .modal-header {
+        flex-shrink: 0;
+        padding: 12px 16px;
+        gap: 10px;
+    }
+
+    .pagos-body .modal-header h2 {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .pagos-body .cerrar {
+        min-width: 44px;
+        min-height: 44px;
+        flex-shrink: 0;
+        border-radius: 10px;
+        background: rgba(255,255,255,.05);
+    }
+
+    .pagos-body .modal-body {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        padding: 14px;
+        gap: 16px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .pagos-body .comprobante-imagen {
+        flex: 0 0 auto;
+        width: 100%;
+        min-height: 0;
+        padding: 10px;
+        border-radius: 12px;
+    }
+
+    .pagos-body .comprobante-imagen img {
+        display: block;
+        width: auto;
+        height: auto;
+        max-width: 100%;
+        max-height: 50vh;
+        max-height: 50dvh;
+        object-fit: contain;
+    }
+
+    .pagos-body .datos-pago {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .pagos-body .datos-pago h3 {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+    .pagos-body .dato {
+        padding: 12px 0;
+    }
+
+    .pagos-body .dato span {
+        font-size: 12px;
+    }
+
+    .pagos-body .dato strong {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* CELULARES MUY ESTRECHOS */
+
+@media screen and (max-width: 360px) {
+
+    .pagos-body .filtros-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pagos-body .tabla-contenedor tr:not(:first-child) {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .pagos-body .tabla-contenedor td {
+        font-size: 12px;
+    }
+
+    .pagos-body .tabla-contenedor td:nth-child(6) {
+        font-size: 19px;
+    }
+}
+
+/* OPTIMIZACION PARA PANTALLAS TACTILES */
+
+@media (hover: none) {
+
+    .pagos-body .boton:hover,
+    .pagos-body .btn-buscar:hover {
+        transform: none;
+    }
+}
+
 
     </style>
 
