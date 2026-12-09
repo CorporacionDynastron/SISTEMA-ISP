@@ -12,7 +12,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Editar Pago - Sistema ISP</title>
 
     <style>
@@ -79,6 +80,8 @@
         }
 
     </style>
+<link rel="stylesheet" href="${pageContext.request.contextPath}/css/formularios-mobile.css?v=8">
+
 </head>
 
 <body>
@@ -223,5 +226,5 @@
 
 </div>
 
-</body>
+<body class="pago-form-body">
 </html>
