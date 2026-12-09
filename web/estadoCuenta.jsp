@@ -92,7 +92,8 @@
 <head>
 
 
-    <meta charset="UTF-8">
+   <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 
     <title>
@@ -687,7 +688,7 @@
 
 
     </style>
-
+<link rel="stylesheet" href="${pageContext.request.contextPath}/css/formularios-mobile.css?v=8">
 
 </head>
 
@@ -1633,7 +1634,7 @@
 </div>
 
 
-</body>
+<body class="cuenta-body">
 
 
 </html>
