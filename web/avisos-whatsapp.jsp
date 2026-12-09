@@ -127,7 +127,7 @@
     <title>Avisos WhatsApp | Grupo Stellar</title>
 
     <link rel="stylesheet"
-          href="<%= contextPath %>/css/estilo.css">
+          href="<%= contextPath %>/css/estilo.css?v=5">
 
 
     <style>
@@ -1176,6 +1176,417 @@
             }
         }
 
+
+/* ==========================================================
+   GRUPO STELLAR - WHATSAPP PREMIUM MOBILE
+   FASE 6
+   ========================================================== */
+
+@media screen and (max-width: 900px) {
+
+    /* CONTENEDOR GENERAL */
+
+    .avisos-whatsapp-body .avisos-contenedor {
+        padding: 16px 12px 24px;
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* BARRA SUPERIOR */
+
+    .avisos-whatsapp-body .topbar {
+        height: auto;
+        min-height: 55px;
+        padding: 12px 14px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .avisos-whatsapp-body .topbar h2 {
+        font-size: 13px;
+        margin: 0;
+    }
+
+    .avisos-whatsapp-body .topbar .usuario {
+        font-size: 12px;
+    }
+
+    /* ENCABEZADO */
+
+    .avisos-whatsapp-body .avisos-encabezado {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+        margin-bottom: 16px;
+    }
+
+    .avisos-whatsapp-body .avisos-encabezado h1 {
+        font-size: clamp(25px, 6.5vw, 32px);
+        line-height: 1.25;
+    }
+
+    .avisos-whatsapp-body .avisos-encabezado p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .avisos-whatsapp-body .buscador-avisos {
+        width: 100%;
+        max-width: none;
+        min-height: 48px;
+        font-size: 16px;
+        padding: 12px 14px;
+        border-radius: 12px;
+    }
+
+    /* PANEL PRINCIPAL DE NOTIFICACIONES */
+
+    .avisos-whatsapp-body .panel-hoy {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 18px;
+        gap: 15px;
+        margin-bottom: 15px;
+        border-radius: 17px;
+    }
+
+    .avisos-whatsapp-body .panel-hoy-contenido {
+        min-width: 0;
+    }
+
+    .avisos-whatsapp-body .panel-hoy-contenido h2 {
+        font-size: 19px;
+        line-height: 1.4;
+    }
+
+    .avisos-whatsapp-body .panel-hoy-contenido p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .avisos-whatsapp-body .panel-hoy-total {
+        width: 100%;
+        min-width: 0;
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 15px;
+        padding: 14px;
+    }
+
+    .avisos-whatsapp-body .panel-hoy-total strong {
+        font-size: clamp(30px, 9vw, 42px);
+        overflow-wrap: anywhere;
+        min-width: 0;
+    }
+
+    .avisos-whatsapp-body .panel-hoy-total span {
+        margin: 0;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    /* ALERTAS DE URGENCIA */
+
+    .avisos-whatsapp-body .urgencia {
+        width: 100%;
+        max-width: 100%;
+        align-items: flex-start;
+        padding: 11px;
+        font-size: 12px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    .avisos-whatsapp-body .urgencia span:first-child {
+        flex-shrink: 0;
+    }
+
+    .avisos-whatsapp-body .urgencia span:last-child {
+        min-width: 0;
+    }
+
+    /* INDICADORES EN DOS COLUMNAS */
+
+    .avisos-whatsapp-body .resumen-avisos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+
+    .avisos-whatsapp-body .resumen-card {
+        padding: 15px;
+        min-width: 0;
+        border-radius: 13px;
+    }
+
+    .avisos-whatsapp-body .resumen-card h3 {
+        font-size: 12px;
+        line-height: 1.5;
+        margin-bottom: 9px;
+        overflow-wrap: anywhere;
+    }
+
+    .avisos-whatsapp-body .resumen-card strong {
+        font-size: 28px;
+        overflow-wrap: anywhere;
+    }
+
+    /* COLORES DE LOS INDICADORES */
+
+    .avisos-whatsapp-body .resumen-emision {
+        border-left: 4px solid #60a5fa;
+    }
+
+    .avisos-whatsapp-body .resumen-recordatorio {
+        border-left: 4px solid #facc15;
+    }
+
+    .avisos-whatsapp-body .resumen-vencimiento {
+        border-left: 4px solid #fb923c;
+    }
+
+    .avisos-whatsapp-body .resumen-segundo {
+        border-left: 4px solid #f87171;
+    }
+
+    .avisos-whatsapp-body .resumen-suspension {
+        border-left: 4px solid #dc2626;
+    }
+
+    /* LISTA DE NOTIFICACIONES */
+
+    .avisos-whatsapp-body .lista-avisos {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .avisos-whatsapp-body .aviso-card {
+        width: 100%;
+        min-width: 0;
+        padding: 16px;
+        border-radius: 16px;
+        background: linear-gradient(
+            145deg,
+            #10243a,
+            #09182b
+        );
+    }
+
+    /* COLORES SEGUN TIPO DE AVISO */
+
+    .avisos-whatsapp-body .aviso-card.emision {
+        border-top-color: #60a5fa;
+    }
+
+    .avisos-whatsapp-body .aviso-card.recordatorio {
+        border-top-color: #facc15;
+    }
+
+    .avisos-whatsapp-body .aviso-card.vencimiento {
+        border-top-color: #fb923c;
+    }
+
+    .avisos-whatsapp-body .aviso-card.segundo-aviso {
+        border-top-color: #f87171;
+    }
+
+    .avisos-whatsapp-body .aviso-card.suspension {
+        border-top-color: #dc2626;
+    }
+
+    /* CABECERA DEL CLIENTE */
+
+    .avisos-whatsapp-body .aviso-cabecera {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 16px;
+    }
+
+    .avisos-whatsapp-body .aviso-cabecera > div {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .avisos-whatsapp-body .aviso-cabecera h2 {
+        font-size: 17px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .avisos-whatsapp-body .codigo-cliente {
+        color: #67e8f9;
+        font-size: 12px;
+    }
+
+    .avisos-whatsapp-body .etiqueta {
+        display: inline-flex;
+        max-width: 100%;
+        font-size: 11px;
+        padding: 7px 10px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    /* INFORMACION DEL CLIENTE */
+
+    .avisos-whatsapp-body .aviso-datos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 16px;
+    }
+
+    .avisos-whatsapp-body .dato {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 6px;
+        min-width: 0;
+        padding: 12px 10px;
+
+        background: rgba(148,163,184,.035);
+        border: 1px solid rgba(148,163,184,.10);
+        border-radius: 10px;
+    }
+
+    .avisos-whatsapp-body .dato span:first-child {
+        color: #94a3b8;
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .avisos-whatsapp-body .dato span:last-child {
+        color: #e2e8f0;
+        font-size: 13px;
+        text-align: left;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    /* DESTACAR MONTO */
+
+    .avisos-whatsapp-body .dato:nth-child(4) span:last-child {
+        color: #4ade80;
+        font-size: 17px;
+        font-weight: 900;
+    }
+
+    /* MENSAJE GENERADO */
+
+    .avisos-whatsapp-body .mensaje-contenedor {
+        margin-top: 12px;
+        min-width: 0;
+    }
+
+    .avisos-whatsapp-body .mensaje-contenedor label {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .avisos-whatsapp-body .mensaje {
+        width: 100%;
+        min-width: 0;
+        min-height: 250px;
+        padding: 13px;
+        font-size: 16px;
+        line-height: 1.6;
+        border-radius: 12px;
+        resize: vertical;
+    }
+
+    /* BOTONES DE ACCION */
+
+    .avisos-whatsapp-body .acciones-aviso {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        margin-top: 14px;
+    }
+
+    .avisos-whatsapp-body .btn-copiar,
+    .avisos-whatsapp-body .btn-whatsapp {
+        width: 100%;
+        min-height: 48px;
+        padding: 12px;
+        border-radius: 11px;
+        font-size: 14px;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .avisos-whatsapp-body .btn-copiar {
+        background: linear-gradient(
+            135deg,
+            #2563eb,
+            #1d4ed8
+        );
+    }
+
+    .avisos-whatsapp-body .btn-whatsapp {
+        background: linear-gradient(
+            135deg,
+            #15803d,
+            #166534
+        );
+
+        border: 1px solid rgba(74,222,128,.25);
+    }
+
+    /* ESTADOS SIN NOTIFICACIONES */
+
+    .avisos-whatsapp-body .sin-avisos {
+        padding: 26px 16px;
+        border-radius: 15px;
+    }
+
+    .avisos-whatsapp-body .sin-avisos h2 {
+        font-size: 19px;
+        line-height: 1.4;
+    }
+
+    .avisos-whatsapp-body .sin-avisos p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+}
+
+/* CELULARES MUY ESTRECHOS */
+
+@media screen and (max-width: 360px) {
+
+    .avisos-whatsapp-body .resumen-card {
+        padding: 11px;
+    }
+
+    .avisos-whatsapp-body .resumen-card h3 {
+        font-size: 11px;
+    }
+
+    .avisos-whatsapp-body .aviso-card {
+        padding: 12px;
+    }
+
+    .avisos-whatsapp-body .aviso-datos {
+        gap: 8px;
+    }
+
+    .avisos-whatsapp-body .dato {
+        padding: 9px;
+    }
+}
+
+/* PANTALLAS TACTILES */
+
+@media (hover: none) {
+
+    .avisos-whatsapp-body .resumen-card:hover,
+    .avisos-whatsapp-body .aviso-card:hover,
+    .avisos-whatsapp-body .btn-copiar:hover,
+    .avisos-whatsapp-body .btn-whatsapp:hover {
+        transform: none;
+    }
+}
+
+
     </style>
 
 </head>
@@ -1191,64 +1602,7 @@
          SIDEBAR
          ===================================================== -->
 
-    <aside class="sidebar">
-
-        <div class="logo">
-
-            🌐 SISTEMA ISP
-
-        </div>
-
-
-        <div class="menu">
-
-
-            <a href="<%= contextPath %>/DashboardServlet">
-
-                📊 Dashboard
-
-            </a>
-
-
-            <a href="<%= contextPath %>/ClienteServlet">
-
-                👥 Clientes
-
-            </a>
-
-
-            <a href="<%= contextPath %>/PagoServlet">
-
-                💳 Pagos
-
-            </a>
-
-
-            <a href="<%= contextPath %>/CobranzasServlet">
-
-                ⚠️ Morosidad
-
-            </a>
-
-
-            <a href="<%= contextPath %>/ReporteServlet">
-
-                📈 Reportes
-
-            </a>
-
-
-            <a href="<%= contextPath %>/AvisosWhatsAppServlet"
-               class="activo">
-
-                📱 Avisos WhatsApp
-
-            </a>
-
-
-        </div>
-
-    </aside>
+    <jsp:include page="menu.jsp"/>
 
 
     <!-- =====================================================
