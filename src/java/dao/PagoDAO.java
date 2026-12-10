@@ -11,6 +11,7 @@ import java.sql.Statement;
 import java.sql.Types;
 import java.time.LocalDate;
 import java.time.YearMonth;
+import java.time.ZoneId;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -637,23 +638,31 @@ public class PagoDAO {
     // =====================================================
 
     private String generarCodigoPago(Connection cn) throws Exception {
-        String fecha = LocalDate.now().toString().replace("-", "");
+        String fecha = LocalDate.now(ZoneId.of("America/Lima"))
+                .toString()
+                .replace("-", "");
+        String prefijo = "PAG-" + fecha + "-";
 
         String sql = """
-            SELECT COUNT(*) + 1
+            SELECT COALESCE(
+                MAX(CAST(SUBSTRING_INDEX(codigo_pago, '-', -1) AS UNSIGNED)),
+                0
+            ) + 1
             FROM pagos
-            WHERE DATE(fecha_pago) = CURDATE()
+            WHERE codigo_pago LIKE ?
             """;
 
-        try (PreparedStatement ps = cn.prepareStatement(sql);
-             ResultSet rs = ps.executeQuery()) {
+        try (PreparedStatement ps = cn.prepareStatement(sql)) {
+            ps.setString(1, prefijo + "%");
 
-            int numero = 1;
-            if (rs.next()) {
-                numero = rs.getInt(1);
+            try (ResultSet rs = ps.executeQuery()) {
+                int numero = 1;
+                if (rs.next()) {
+                    numero = rs.getInt(1);
+                }
+
+                return String.format("%s%04d", prefijo, numero);
             }
-
-            return String.format("PAG-%s-%04d", fecha, numero);
         }
     }
 

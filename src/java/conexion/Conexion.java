@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class Conexion {
 
     private static final String URL =
-            "jdbc:mysql://localhost:3306/sistema_isp?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
+            "jdbc:mysql://localhost:3306/sistema_isp?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Lima";
 
     private static final String USER = "isp_admin";
 
